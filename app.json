@@ -1,4 +1,10 @@
 {
-  "name": "workreap",
-  "displayName": "workreap"
+  "name": "Link",
+  "displayName": "Link",
+  "slug": "match",
+  "extra": {
+    "eas": {
+      "projectId": "38341153-94a2-47e9-bcd1-b43fecff845b"
+    }
+  }
 }

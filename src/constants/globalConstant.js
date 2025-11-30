@@ -1,4 +1,4 @@
-export const BaseUrl = "https://matched-link.com/wp-json/api/v1/";
+export const BaseUrl = "https://match.karlgraphic.com/wp-json/api/v1/";
 
 export const iconColor = "#1C1C1C";
 export const borderColor = "#DDDDDD";
